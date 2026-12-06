@@ -1,6 +1,4 @@
 ## Hi there 👋
-
-<!--
 **Bisc91/Bisc91** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 - 🔭 I’m currently exploring data analytics in business, marketing, and e-commerce
